@@ -1,0 +1,15 @@
+# Descripción general del proyecto
+
+OSTIN es una plataforma local de investigación OSINT que reúne en un expediente el trabajo de varios especialistas, las observaciones obtenidas, su procedencia y los artefactos asociados. Está orientada a investigaciones legítimas que utilicen fuentes públicas, documentos aportados por el operador y consultas técnicas expresamente autorizadas.
+
+El problema que aborda es la fragmentación del trabajo de investigación: resultados repartidos entre herramientas, formatos y fuentes distintas pueden perder su contexto, sus límites o la relación con la tarea que los produjo. OSTIN pretende coordinar ese trabajo y conservar una cadena de información que permita revisar qué se observó, de dónde procede, qué tarea lo generó y qué aspectos siguen sin confirmar.
+
+La arquitectura funcional documentada incluye un Director y siete especialistas lógicos: identidad digital, huella web, infraestructura, fuentes institucionales, organizaciones, documentos y verificación. El Director prepara y coordina las tareas; los especialistas producen resultados estructurados. La verificación examina las observaciones disponibles, sus procedencias, convergencias y discrepancias. La persistencia local conserva expedientes, eventos, observaciones y referencias a artefactos. La interfaz principal está construida con Streamlit y el almacenamiento utiliza SQLite.
+
+En la rama principal consultada, la versión de fuente declarada es 0.8.0. El inventario público del repositorio de desarrollo clasifica los ocho roles como parciales; no hay ocho agentes completos. Algunas ampliaciones —entre ellas el modelo explícito de entidades, relaciones e hipótesis, servicios de inteligencia conectados al Director y el nuevo contrato de expediente— existen en una rama de desarrollo posterior, pero no están integradas en `main`. Por ello, no se describen aquí como capacidades liberadas.
+
+OSTIN está pensado para operadores e investigadores que necesitan organizar trabajo OSINT autorizado y conservar evidencias revisables. No es un buscador universal, un sistema de atribución automática de identidades, un registro oficial, una herramienta de certificación de hechos ni un sustituto del juicio humano. Una coincidencia entre fuentes no demuestra por sí sola independencia, propiedad o autoría. La evaluación de una hipótesis tampoco debe confundirse con su confirmación.
+
+El proyecto no habilita operaciones activas de intrusión, explotación o escaneo. Las consultas de red admitidas se someten a autorización específica y a límites definidos. La disponibilidad real de cada conector, la validación en el equipo Windows del operador y las capacidades todavía en rama se detallan en [Capacidades](capabilities.md) y deberán leerse junto con las limitaciones cuando se publiquen.
+
+Esta descripción resume el alcance y las limitaciones documentadas en el material de referencia disponible. No implica que se hayan ejecutado pruebas funcionales nuevas durante la preparación de este paquete.
