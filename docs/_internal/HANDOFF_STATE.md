@@ -45,4 +45,5 @@ La rama de OSTIN consultada estaba 199 commits por delante de `main` y 0 por det
 - Coincidencias de patrones sensibles: ninguna en los archivos revisados antes del cierre.
 - Rama pública de trabajo: `docs/phase-a-foundation-2026-12-08`.
 - Rama pública `main`: sin modificaciones en esta fase.
+- PR de revisión: #1 (https://github.com/ztophack/OSTIN-PUBLIC/pull/1), abierta contra main, sin fusionar. GitHub devolvió mergeable=false al crearla; no se ha determinado la causa ni se ha intentado fusionar.
 - Estado de sincronización: cambios confirmados en el remoto GitHub de la rama de trabajo y verificados por lectura posterior.
