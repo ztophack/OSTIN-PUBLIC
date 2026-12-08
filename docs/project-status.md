@@ -59,3 +59,23 @@ No se ejecutaron pruebas funcionales de OSTIN desde este ciclo documental. Tampo
 5. Actualizar este documento solo cuando cambie la evidencia de la rama principal o exista una nueva referencia validada.
 
 Este estado es una fotografía documental de los commits indicados, no una garantía de funcionamiento en producción.
+
+## Verificación pendiente — Intelligence Core (2026-12-08)
+
+La rama privada de desarrollo de OSTIN contiene el HEAD inicial `54d053fa6dc5fe1b4427569dfc38bb1581042bfd`, publicado pero **no verificado funcionalmente**. La suite `unittest_runner.py`, `pytest -m "not slow" -q` y `compileall` no se ejecutaron sobre ese SHA. No se declara PASS ni se trasladan resultados históricos de otro commit.
+
+Se preparó un paquete externo de verificación, SHA-256 `38c9eb934fd4c0c027422657bb65aee6ee3c2b2562258cf391f18dad97feab65`, con el script `VERIFY_HEAD_54D053F.ps1`. Requiere un entorno con checkout y dependencias; los intentos de reconstrucción, descarga, bundle y sandbox de esta sesión no consiguieron proporcionar un runtime ejecutable.
+
+Comandos registrados para la verificación reproducible:
+
+```bash
+python -m pip install -r requirements-core.txt -r requirements-dev.txt
+python -m pip check
+python -m compileall -q app.py core agents storage tools tests
+python tests/unittest_runner.py
+python -m pytest -m "not slow" -q
+```
+
+El resultado esperado es una suite verde, pero **todavía no existe evidencia de ese resultado**. La decisión de integración debe permanecer pendiente hasta disponer de una ejecución identificada por SHA.
+
+La rama de desarrollo continuó después con trabajo no integrado en main: autorizador CLI local, integración mediante el agregado de servicios y E2E sintético de Documentos. Esos tests también están escritos pero no ejecutados. El autorizador local compara el usuario de sesión y solicita confirmación en terminal; no equivale a autenticación SSO resistente a un equipo comprometido.

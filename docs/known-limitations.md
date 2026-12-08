@@ -42,3 +42,12 @@ OSTIN no debe:
 - ampliar por sí mismo el objetivo o alcance autorizado.
 
 Estas limitaciones se revisarán cuando exista nueva evidencia en la rama principal. Ver [Capacidades](capabilities.md) y [Estado del proyecto](project-status.md).
+
+## Verificación pendiente de la rama de desarrollo
+
+- El HEAD `54d053fa6dc5fe1b4427569dfc38bb1581042bfd` está publicado pero no se ejecutaron sobre él `compileall`, `tests/unittest_runner.py` ni `pytest -m "not slow" -q`. El paquete de verificación preparado tiene SHA-256 `38c9eb934fd4c0c027422657bb65aee6ee3c2b2562258cf391f18dad97feab65` y contiene `VERIFY_HEAD_54D053F.ps1`.
+- El bloqueo fue de entorno, no un fallo de tests demostrado. No hay un resultado PASS ni FAIL del HEAD 54d053f; no reutilizar resultados históricos de otro SHA.
+- Los commits posteriores de la rama de desarrollo añaden `ReviewerAuthorizerCLI`, integración a través de `IntelligenceServices` y un E2E local de PDF para Documentos. Sus nuevas pruebas están escritas e incorporadas al runner, pero tampoco se han ejecutado.
+- `ReviewerAuthorizerCLI` depende de la identidad local visible mediante `getpass.getuser()`, una allowlist y confirmación interactiva. Es un gate de operador local; no es autenticación criptográfica, OIDC/LDAP ni un mecanismo apto por sí solo para un entorno multiusuario no confiable.
+- El E2E de Documentos utiliza un PDF sintético y no consulta fuentes externas. No demuestra OCR, interoperabilidad con PDFs escaneados ni conectividad OSINT real.
+- La compatibilidad con Windows 11/NTFS, la ejecución real de conectores y las consultas OSINT live continúan pendientes de validación.
