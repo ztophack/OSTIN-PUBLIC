@@ -25,7 +25,7 @@ Todos los ocho archivos se publicaron en commits individuales. La lectura poster
 
 - Ninguno de los documentos previstos en FASES A–D.
 - Mantenimiento continuo pendiente según evolucionen las ramas privadas, las pruebas y las decisiones de integración.
-- Ejecución inicial de GitHub Actions (PR run 48075965742) falló en el lint Markdown por finales de línea, separación de encabezados/listas y regla de espaciado de tablas; correcciones publicadas en commits separados. Nueva ejecución pendiente.
+- Ejecución inicial de GitHub Actions (PR run 48075965742) falló en el lint Markdown por finales de línea, separación de encabezados/listas y regla de espaciado de tablas. Tras correcciones por commits separados, push run 48076686338 sobre HEAD `d9faf79eadf00da6b40b28512062265b4c7c6f31` terminó success: lint Markdown y comprobación de enlaces completados correctamente.
 
 ## Resumen de fases publicadas
 
@@ -80,7 +80,7 @@ La PR #1 informó inicialmente `mergeable=false`. La comparación confirmó ance
 ## Próxima acción exacta
 
 1. Consultar el estado final de la PR #1 y confirmar que sigue abierta, no Draft y mergeable.
-2. Consultar el nuevo run de GitHub Actions tras las correcciones y verificar el lint Markdown y el chequeo de enlaces.
+2. Conservar el run 48076686338 como evidencia de validación documental del HEAD d9faf79; repetir validación si se modifican documentos o workflow.
 3. Si no hubo ejecución, registrar el motivo observable (no inferir facturación ni causa sin evidencia) y dejar explícito que la validación del workflow está pendiente.
 4. Mantener la PR sin fusionar y no modificar OSTIN-PUBLIC `main` ni OSTIN privado `main`.
 
@@ -89,6 +89,7 @@ La PR #1 informó inicialmente `mergeable=false`. La comparación confirmó ance
 - Documentos FASE B: 4/4 publicados y leídos de vuelta.
 - Documentos FASE C: 7/7 publicados y leídos de vuelta.
 - Documentos FASE D: 8/8 publicados y leídos de vuelta.
+- GitHub Actions documental: run 48076686338, job Markdown format and link checks, conclusion success; lint Markdown success y check Markdown links success sobre HEAD `d9faf79eadf00da6b40b28512062265b4c7c6f31`.
 - Commits individuales por archivo: sí.
 - Coincidencias de patrones sensibles: ninguna en los archivos revisados antes del cierre; comprobación heurística solamente.
 - Últimos commits verificados por lectura: sí.
