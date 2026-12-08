@@ -1,6 +1,6 @@
 # Capacidades y estado verificable
 
-Esta tabla distingue la presencia de código en `main`, las ampliaciones que solo están en ramas y las funciones incompletas. “Verificado” se limita a la referencia y prueba indicadas; no equivale a validación de producción. Los SHA identifican snapshots privados de código y no publican su contenido.
+Esta tabla distingue la presencia de código en `main`, las ampliaciones que solo están en ramas y las funciones incompletas. “Verificado” se limita a la referencia y prueba indicada; no equivale a validación de producción. Los SHA identifican snapshots privados de código y no publican su contenido.
 
 | Capacidad | Estado | Evidencia | Notas |
 |---|---|---|---|

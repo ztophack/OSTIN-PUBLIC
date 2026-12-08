@@ -13,7 +13,7 @@ Este repositorio no es el canal para publicar código privado, datos de investig
 
 ## Antes de abrir una contribución
 
-1. Lee el README y los documentos relacionados con el cambio.
+1. Lee la descripción del proyecto, las capacidades y los documentos relacionados con el cambio.
 2. Comprueba que la afirmación corresponde a la rama y commit citados.
 3. Distingue implementación, prueba, integración y validación real.
 4. Redacta de nuevo; no copies materiales privados del repositorio de desarrollo.

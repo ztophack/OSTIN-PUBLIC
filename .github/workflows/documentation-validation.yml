@@ -44,7 +44,7 @@ jobs:
           JSON
           npx --yes markdownlint-cli2@0.24.2 \
             --config "$RUNNER_TEMP/markdownlint-cli2.jsonc" \
-            "README.md" "CHANGELOG.md" "CONTRIBUTING.md" "SECURITY.md" "docs/**/*.md"
+            "CHANGELOG.md" "CONTRIBUTING.md" "SECURITY.md" "docs/**/*.md"
 
       - name: Check Markdown links
         uses: lycheeverse/lychee-action@v2.9.0
@@ -56,7 +56,6 @@ jobs:
             --host-concurrency 2
             --timeout 20
             --max-retries 2
-            "./README.md"
             "./CHANGELOG.md"
             "./CONTRIBUTING.md"
             "./SECURITY.md"

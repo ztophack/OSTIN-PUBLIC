@@ -12,4 +12,4 @@ OSTIN está pensado para operadores e investigadores que necesitan organizar tra
 
 El proyecto no habilita operaciones activas de intrusión, explotación o escaneo. Las consultas de red admitidas se someten a autorización específica y a límites definidos. La disponibilidad real de cada conector, la validación en el equipo Windows del operador y las capacidades todavía en rama se detallan en [Capacidades](capabilities.md) y deberán leerse junto con las limitaciones cuando se publiquen.
 
-Para una introducción breve, consulta el [README](../README.md). Esta descripción refleja referencias remotas inspeccionadas el 8 de diciembre de 2026; no implica que se hayan ejecutado pruebas funcionales nuevas en esa fecha.
+Esta descripción resume el alcance y las limitaciones documentadas en el material de referencia disponible. No implica que se hayan ejecutado pruebas funcionales nuevas durante la preparación de este paquete.
