@@ -42,7 +42,7 @@ La rama de OSTIN consultada estaba 199 commits por delante de `main` y 0 por det
 ## Verificación
 - Últimos commits verificados por lectura: sí.
 - Contenido validado contra repo privado: sí, exclusivamente para las afirmaciones incluidas en README.md; la investigación documental completa sigue pendiente.
-- Secretos detectados: no se encontraron coincidencias con los patrones de búsqueda especificados en README.md.
+- Coincidencias de patrones sensibles: ninguna en los archivos revisados antes del cierre.
 - Rama pública de trabajo: `docs/phase-a-foundation-2026-12-08`.
 - Rama pública `main`: sin modificaciones en esta fase.
 - Estado de sincronización: cambios confirmados en el remoto GitHub de la rama de trabajo y verificados por lectura posterior.
