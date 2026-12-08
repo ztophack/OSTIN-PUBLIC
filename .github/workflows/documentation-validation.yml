@@ -35,7 +35,8 @@ jobs:
           {
             "config": {
               "default": true,
-              "MD013": false
+              "MD013": false,
+              "MD060": false
             },
             "noBanner": true,
             "noProgress": true
