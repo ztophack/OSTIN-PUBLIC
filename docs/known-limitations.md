@@ -33,6 +33,7 @@ Esta página evita que la existencia de código, una prueba aislada o una descri
 ## Límites funcionales deliberados
 
 OSTIN no debe:
+
 - atribuir una cuenta o identidad por una coincidencia aislada;
 - convertir automáticamente una mención documental en una relación de titularidad;
 - confirmar una hipótesis solo por su evaluación automática;
